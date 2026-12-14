@@ -8,7 +8,7 @@ metamodel_pin: 1.0.0
 
 # The metamodel-pointer.yaml `metamodel:` block is validated against this
 # OpenDEAM ref (validate-allocation.yml).
-root_model_pin: v0.8.0
+root_model_pin: v0.9.3
 
 # Shared toolchain pin: regenerate_catalog.py, check_catalog_index.py,
 # check_authorship.py and the index schema are vendored from this
