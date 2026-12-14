@@ -2,7 +2,7 @@
 
 > A reusable architecture pattern (e.g. API Gateway, Event Sourcing, CQRS) that resolves a recurring design problem.
 
-**Layer:** L2 : **Entity:** `dea:ArchitecturePattern` (class alias `AP`) : **Root model:** [OpenDEAM v0.8.0](https://github.com/technehub-labs/dea-architecture-framework) : **Metamodel:** [v1.0.0](https://github.com/technehub-labs/dea-metamodel)
+**Layer:** L2 : **Entity:** `dea:ArchitecturePattern` (class alias `AP`) : **Root model:** [OpenDEAM v0.9.3](https://github.com/technehub-labs/dea-architecture-framework) : **Metamodel:** [v1.0.0](https://github.com/technehub-labs/dea-metamodel)
 
 **Owner:** TechNeHub Labs
 
@@ -16,8 +16,8 @@ standard). Population is evidence-gated; see `docs/FOUNDATIONS.md` §7.
 
 | Item | State |
 |---|---|
-| Metamodel pointer | hybrid (identity + allocation blocks), pinned to OpenDEAM v0.8.0 |
-| Dependency manifest | `dependencies.yaml`: metamodel 1.0.0, root model v0.8.0, metaframework v2.6.0 |
+| Metamodel pointer | hybrid (identity + allocation blocks), pinned to OpenDEAM v0.9.3 |
+| Dependency manifest | `dependencies.yaml`: metamodel 1.0.0, root model v0.9.3, metaframework v2.6.0 |
 | Schema projection | metamodel v1.0.0 projection + catalogue-instance layer |
 | Record documentation standard | `docs/RECORD-STANDARD.md`, Gate 6 |
 | Population | gated on the population CR |
