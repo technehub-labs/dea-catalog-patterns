@@ -17,7 +17,7 @@ standard). Population is evidence-gated; see `docs/FOUNDATIONS.md` §7.
 | Item | State |
 |---|---|
 | Metamodel pointer | hybrid (identity + allocation blocks), pinned to OpenDEAM v0.9.3 |
-| Dependency manifest | `dependencies.yaml`: metamodel 1.0.0, root model v0.9.3, metaframework v2.6.0 |
+| Dependency manifest | `dependencies.yaml`: metamodel 1.0.0, root model v0.9.3, metaframework v2.8.0 |
 | Schema projection | metamodel v1.0.0 projection + catalogue-instance layer |
 | Record documentation standard | `docs/RECORD-STANDARD.md`, Gate 6 |
 | Population | gated on the population CR |
