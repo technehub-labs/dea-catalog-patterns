@@ -31,7 +31,7 @@ candidate → corroborated → reviewed → canonical.
 ## 4. Allocation
 
 `dea:entity-architecture-pattern` (alias `AP`), layer L2 / L2-reusable-knowledge, pinned against
-OpenDEAM v0.8.0. Validated remotely by `validate-allocation.yml`
+OpenDEAM v0.9.3. Validated remotely by `validate-allocation.yml`
 and locally by Gate 2. Upstream pins live in `dependencies.yaml`.
 
 ## 5. Cross-catalogue reference policy
